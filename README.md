@@ -1,2 +1,2 @@
 # DARSHAN AI
-Standalone Android voice-command assistant. Native permissions required; no ChatGPT account or API key. Build/test status is reported by GitHub Actions.
+Native Android voice-command assistant with microphone foreground service, Android SpeechRecognizer, supported local commands and opt-in accessibility. No ChatGPT account or API key. Phone speech service may need internet. Calls use explicit confirmation before direct dial; messages open a draft for review. Wake phrase is recognized only during an explicitly started listening service; background launch varies by device. Android permissions are set on the device, not remotely. GitHub Actions builds and verifies the debug APK and runs parser tests. Physical-device and end-to-end tests remain required.
